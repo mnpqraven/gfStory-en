@@ -7,7 +7,7 @@ A Girls's Frontline cutscene simulator.
 ## NixOS
 
 - jump into the development shell with `nix develop` or `direnv allow`
-- `just build` builds everything
+- `just build`(a wrapper over `nix build`) builds everything
 
 ## Others
 
